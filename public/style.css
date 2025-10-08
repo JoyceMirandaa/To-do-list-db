@@ -1,18 +1,19 @@
 body{
-    font-family: Optima, sans-serif;
+    font-family: "Courier New", "Courier", monospace;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: #f7b5e3;
     margin: 0;
+    background-image: url("cidade.gif");
+    background-size: cover;
 }
 
 .container{
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(255, 254, 248);
     padding: 20px;
     border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0 100px rgb(255, 205, 131);
     width: 300px;
 }
 
@@ -28,14 +29,14 @@ h1{
 input{
     flex: 1;
     padding: 10px;
-    border: 1px solid #ccc; 
+    border: 1px solid #fff59f; 
     border-radius: 4px; 
 }
 
 button{
     padding: 10px;
     border: none;
-    background: #a529df;
+    background: #ffde82;
     color: white;
     cursor: pointer;
     border-radius: 4px;
@@ -43,11 +44,12 @@ button{
 }
 
 button:hover{
-    background: #1a672b;
+    background: #ffde82;
 }
 
 ul{
-    list-style: none;
+    list-style-type: disc;
+    color: rgb(0, 0, 0);
     padding: 0;
 }
 
@@ -56,16 +58,16 @@ li{
     justify-content: space-between;
     align-items: center;
     padding: 10px;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #ffb23f;
 }
 
 li.completed{
     text-decoration: line-through;
-    color: #777;
+    color: #fdbf37;
 }
 
 .remove-btn{
-    background: #dc3545;
+    background: #e78636;
     border: none;
     padding: 5px 10px;
     color: white;
@@ -74,5 +76,5 @@ li.completed{
 }
 
 .remove-btn:hover{
-    background: #941c28;
+    background: #e78636;
 }
